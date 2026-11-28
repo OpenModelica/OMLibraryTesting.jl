@@ -79,6 +79,8 @@ The reference results of a library version, as OpenModelica's library testing ta
   development versions.
 - Buildings: the Dymola results it ships, Resources/ReferenceResults/Dymola/`<key>.txt` (BuildingsPy format)
   of the installed library.
+- Another library: omc's results in this repository (`omc_reference_dir`), `<key>.csv.xz`, when there are some
+  for its version.
 """
 function reference_source(library::String, version::String)::ReferenceSource
     local github::String = "https://raw.githubusercontent.com"
@@ -93,6 +95,8 @@ function reference_source(library::String, version::String)::ReferenceSource
     library == "Buildings" &&
         return ReferenceSource(joinpath(installed_library_dir(library, version), "Resources", "ReferenceResults", "Dymola"),
                                KEY_FILE, ".txt")
+    local omc::String = omc_reference_dir(library, version)
+    isdir(omc) && return ReferenceSource(omc, KEY_FILE, ".csv.xz")
     throw(ArgumentError("no reference results known for $library $version"))
 end
 

@@ -12,7 +12,7 @@ Environment variables:
                             a version OMFrontend does not bundle (e.g. "MSL:4.1.0") is the installed library.
     OMJL_COVERAGE_LIBRARY   Optional "Name@version": the experiment models of that installed library instead of the
                             MSL's (models/experiments_<Name>_<version>.txt), loaded with the libraries it uses;
-                            up to simulate, or validate for a library with reference results (REFERENCE_LIBRARIES;
+                            up to simulate, or validate for a library with reference results (has_reference_results;
                             coverage_target): the run downloads those of its models first (download_references).
     OMJL_COVERAGE_TIMEOUT   Per-model timeout seconds (default: 1500).
     OMJL_COVERAGE_DOMAIN    Optional domain regex filter.

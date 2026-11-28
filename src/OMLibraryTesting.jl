@@ -74,7 +74,7 @@ export signals_json, write_signals
 export coverage_funnel, publish_site, site_history, site_folder, library_site_folder
 export CoverageTarget, coverage_target, coverage_target_from_env
 export download_reference, download_references, maplib_reference_path, maplib_branch
-export ReferenceSource, ReferenceLayout, reference_source, installed_library_dir
+export ReferenceSource, ReferenceLayout, reference_source, installed_library_dir, omc_reference_dir, has_reference_results
 export categorize_error, categorize_results, print_error_analysis
 export models_with_error, error_for_model, run_frontend_coverage
 export subcategorize_meta_errors

@@ -78,6 +78,23 @@ ScalableTestSuite, PowerSystems, PowerGrids (their reference repositories) and B
 const REFERENCE_LIBRARIES = ("ModelicaTest", "ScalableTestSuite", "PowerSystems", "PowerGrids", "Buildings")
 
 """
+    omc_reference_dir(name, version) -> String
+
+The reference results omc made for a library version that has none of its own, in this repository:
+`reference/OMC/<name>_<version>/<key>.csv.xz` (`scripts/generate_omc_references.jl`).
+"""
+omc_reference_dir(name::String, version::String)::String =
+    abspath(joinpath(@__DIR__, "..", "reference", "OMC", "$(name)_$(version)"))
+
+"""
+    has_reference_results(name, version) -> Bool
+
+Whether a library version has reference results: its own (`REFERENCE_LIBRARIES`) or omc's (`omc_reference_dir`).
+"""
+has_reference_results(name::String, version::String)::Bool =
+    name in REFERENCE_LIBRARIES || isdir(omc_reference_dir(name, version))
+
+"""
     msl_library_version(msl_version) -> String
 
 The library version of an `MSL_Version` string: `"MSL:4.1.0"` -> `"4.1.0"`.
@@ -95,7 +112,7 @@ What a coverage run measures: the experiment models of the MSL in one version, o
 - `registry`: its registry of overrides (it need not exist: no overrides).
 - `label`: its name on reports and the site (`"MSL 4.1.0"`, `"Buildings 13.0.0"`).
 - `folder`: its folder of the coverage site (`site_folder`, `library_site_folder`).
-- `references`: whether reference results exist for it (the MSL, `REFERENCE_LIBRARIES`), so that its models
+- `references`: whether reference results exist for it (the MSL, `has_reference_results`), so that its models
   can reach validate.
 """
 struct CoverageTarget
@@ -132,7 +149,7 @@ function coverage_target(; msl::String = "MSL:3.2.3", library::String = "")::Cov
     local version::String = String(parts[2])
     local registry::String = joinpath(@__DIR__, "..", "models", "models_$(name)_$(version).toml") |> abspath
     return CoverageTarget(name, version, "LIB:$name@$version", registry, "$name $version",
-                          library_site_folder(name, version), name in REFERENCE_LIBRARIES)
+                          library_site_folder(name, version), has_reference_results(name, version))
 end
 
 """

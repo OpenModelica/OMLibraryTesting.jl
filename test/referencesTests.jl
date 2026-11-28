@@ -48,10 +48,33 @@ end
         @test OLT._reference_folder(".mat.xz") == ("mat", ".mat")
         @test OLT._reference_folder("_res.mat") == ("mat", ".mat")
         @test OLT._reference_folder(".txt") == ("txt", ".txt")
-        @test_throws ArgumentError OLT.reference_source("PNlib", "3.0.0")
-        @test_throws ArgumentError OLT.download_references(OLT.coverage_target(; library = "PNlib@3.0.0"))
+        @test_throws ArgumentError OLT.reference_source("NoSuchLibrary", "1.0.0")
+        @test_throws ArgumentError OLT.download_references(OLT.coverage_target(; library = "NoSuchLibrary@1.0.0");
+                                                           models = String[])
+        @test !OLT.has_reference_results("NoSuchLibrary", "1.0.0")
+        @test !OLT.has_reference_results("PNlib", "0.0.1")
         @test OLT._openmodelica_style_name("a.b.der(c)") == "der(a.b.c)"
         @test OLT._openmodelica_style_name("der(x)") == "der(x)"
+    end
+
+    @testset "omc's references in the repository" begin
+        local source = OLT.reference_source("DeltaRobot", "1.0.2")
+        @test source == OLT.ReferenceSource(OLT.omc_reference_dir("DeltaRobot", "1.0.2"), OLT.KEY_FILE, ".csv.xz")
+        @test OLT.coverage_target(; library = "DeltaRobot@1.0.2").references
+        #= A file per experiment model omc simulated, under the model's key. =#
+        local modelKeys = Set(OLT._model_name_to_ref_key(String(first(split(l, '|'))))
+                              for l in eachline(joinpath(@__DIR__, "..", "models", "experiments_DeltaRobot_1.0.2.txt"))
+                              if !isempty(l))
+        @test all(f -> replace(f, ".csv.xz" => "") in modelKeys, readdir(source.url))
+        mktempdir() do dir
+            local model = "DeltaRobot.Scenarios.DeltaRobot_IdealActPos_PositionValidation"
+            @test OLT.download_references([model], dir, source) == 1
+            local path = OLT.reference_path(dir, OLT._model_name_to_ref_key(model))
+            local ref = OLT.load_reference(path)
+            @test "inverseKinematic.posDerivative[1].x" in keys(ref.signals)
+            @test issorted(ref.time) && first(ref.time) == 0.0 && last(ref.time) ≈ 0.5026
+            @test Set(OLT.reference_signal_names(path)) == Set(OLT.default_comparison_signals(ref))
+        end
     end
 
     @testset "MAT v4 and BuildingsPy readers" begin
