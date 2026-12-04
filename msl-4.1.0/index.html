@@ -33,12 +33,12 @@ pre { background: var(--bar); padding: 10px 12px; border-radius: 4px; overflow-x
 <nav><a href="../">MSL 3.2.3</a><strong>MSL 4.1.0</strong></nav>
 <h1>OM.jl coverage of the MSL 4.1.0 examples</h1>
 <p class="lead">Each experiment model goes through OM.jl's pipeline: flatten (frontend), translate (backend), simulate, and validate against the reference trajectories. Measured by <a href="https://github.com/OpenModelica/OMLibraryTesting.jl">OMLibraryTesting.jl</a>.</p>
-<h2>Latest: <a href="runs/2026-12-01/">2026-12-01</a>, 534 models</h2>
+<h2>Latest: <a href="runs/2026-12-04/">2026-12-04</a>, 534 models</h2>
 <div class="funnel">
 <div>frontend</div><div class="track"><div class="fill" style="width: 99.8%; background: var(--frontend)"></div></div><div class="num">533 · 99.8 %</div>
 <div>backend</div><div class="track"><div class="fill" style="width: 99.3%; background: var(--backend)"></div></div><div class="num">530 · 99.3 %</div>
 <div>simulate</div><div class="track"><div class="fill" style="width: 98.1%; background: var(--simulate)"></div></div><div class="num">524 · 98.1 %</div>
-<div>validate</div><div class="track"><div class="fill" style="width: 95.7%; background: var(--validate)"></div></div><div class="num">511 · 95.7 %</div>
+<div>validate</div><div class="track"><div class="fill" style="width: 96.1%; background: var(--validate)"></div></div><div class="num">513 · 96.1 %</div>
 </div>
 
 <h2>Per run</h2><svg viewBox="0 0 900 220" width="100%" role="img" aria-label="Coverage per run">
@@ -48,96 +48,102 @@ pre { background: var(--bar); padding: 10px 12px; border-radius: 4px; overflow-x
 <line x1="40" x2="888" y1="56.0" y2="56.0" style="stroke: var(--line)"/><text x="34" y="60.0" text-anchor="end">75%</text>
 <line x1="40" x2="888" y1="10.0" y2="10.0" style="stroke: var(--line)"/><text x="34" y="14.0" text-anchor="end">100%</text>
 <text x="40.0" y="212" text-anchor="start">2026-10-12</text>
-<text x="181.33333333333334" y="212" text-anchor="middle">2026-10-22</text>
-<text x="322.6666666666667" y="212" text-anchor="middle">2026-10-27</text>
-<text x="464.0" y="212" text-anchor="middle">2026-11-01</text>
-<text x="605.3333333333334" y="212" text-anchor="middle">2026-11-13</text>
-<text x="746.6666666666666" y="212" text-anchor="middle">2026-11-19</text>
-<text x="888.0" y="212" text-anchor="end">2026-12-01</text>
-<polyline points="40.0,10.3 87.1,10.3 134.2,11.0 181.3,11.0 228.4,10.3 275.6,10.3 322.7,10.3 369.8,10.7 416.9,10.3 464.0,10.3 511.1,10.7 558.2,11.0 605.3,10.3 652.4,10.7 699.6,10.7 746.7,10.7 793.8,10.3 840.9,10.3 888.0,10.3" style="fill: none; stroke: var(--frontend); stroke-width: 2"/>
+<text x="173.89473684210526" y="212" text-anchor="middle">2026-10-22</text>
+<text x="307.7894736842105" y="212" text-anchor="middle">2026-10-27</text>
+<text x="441.6842105263158" y="212" text-anchor="middle">2026-11-01</text>
+<text x="575.578947368421" y="212" text-anchor="middle">2026-11-13</text>
+<text x="709.4736842105264" y="212" text-anchor="middle">2026-11-19</text>
+<text x="843.3684210526316" y="212" text-anchor="middle">2026-12-01</text>
+<text x="888.0" y="212" text-anchor="end">2026-12-04</text>
+<polyline points="40.0,10.3 84.6,10.3 129.3,11.0 173.9,11.0 218.5,10.3 263.2,10.3 307.8,10.3 352.4,10.7 397.1,10.3 441.7,10.3 486.3,10.7 530.9,11.0 575.6,10.3 620.2,10.7 664.8,10.7 709.5,10.7 754.1,10.3 798.7,10.3 843.4,10.3 888.0,10.3" style="fill: none; stroke: var(--frontend); stroke-width: 2"/>
 <circle cx="40.0" cy="10.3" r="3" style="fill: var(--frontend)"><title>2026-10-12 frontend 533/534</title></circle>
-<circle cx="87.1" cy="10.3" r="3" style="fill: var(--frontend)"><title>2026-10-13 frontend 533/534</title></circle>
-<circle cx="134.2" cy="11.0" r="3" style="fill: var(--frontend)"><title>2026-10-19 frontend 531/534</title></circle>
-<circle cx="181.3" cy="11.0" r="3" style="fill: var(--frontend)"><title>2026-10-22 frontend 531/534</title></circle>
-<circle cx="228.4" cy="10.3" r="3" style="fill: var(--frontend)"><title>2026-10-23 frontend 533/534</title></circle>
-<circle cx="275.6" cy="10.3" r="3" style="fill: var(--frontend)"><title>2026-10-25 frontend 533/534</title></circle>
-<circle cx="322.7" cy="10.3" r="3" style="fill: var(--frontend)"><title>2026-10-27 frontend 533/534</title></circle>
-<circle cx="369.8" cy="10.7" r="3" style="fill: var(--frontend)"><title>2026-10-28 frontend 532/534</title></circle>
-<circle cx="416.9" cy="10.3" r="3" style="fill: var(--frontend)"><title>2026-10-31 frontend 533/534</title></circle>
-<circle cx="464.0" cy="10.3" r="3" style="fill: var(--frontend)"><title>2026-11-01 frontend 533/534</title></circle>
-<circle cx="511.1" cy="10.7" r="3" style="fill: var(--frontend)"><title>2026-11-04 frontend 532/534</title></circle>
-<circle cx="558.2" cy="11.0" r="3" style="fill: var(--frontend)"><title>2026-11-07 frontend 531/534</title></circle>
-<circle cx="605.3" cy="10.3" r="3" style="fill: var(--frontend)"><title>2026-11-13 frontend 533/534</title></circle>
-<circle cx="652.4" cy="10.7" r="3" style="fill: var(--frontend)"><title>2026-11-16 frontend 532/534</title></circle>
-<circle cx="699.6" cy="10.7" r="3" style="fill: var(--frontend)"><title>2026-11-18 frontend 532/534</title></circle>
-<circle cx="746.7" cy="10.7" r="3" style="fill: var(--frontend)"><title>2026-11-19 frontend 532/534</title></circle>
-<circle cx="793.8" cy="10.3" r="3" style="fill: var(--frontend)"><title>2026-11-25 frontend 533/534</title></circle>
-<circle cx="840.9" cy="10.3" r="3" style="fill: var(--frontend)"><title>2026-11-28 frontend 533/534</title></circle>
-<circle cx="888.0" cy="10.3" r="3" style="fill: var(--frontend)"><title>2026-12-01 frontend 533/534</title></circle>
-<polyline points="40.0,43.8 87.1,43.4 134.2,12.4 181.3,12.4 228.4,11.4 275.6,10.7 322.7,10.7 369.8,11.0 416.9,10.7 464.0,10.7 511.1,11.0 558.2,11.4 605.3,10.7 652.4,11.0 699.6,11.7 746.7,11.7 793.8,11.4 840.9,11.4 888.0,11.4" style="fill: none; stroke: var(--backend); stroke-width: 2"/>
+<circle cx="84.6" cy="10.3" r="3" style="fill: var(--frontend)"><title>2026-10-13 frontend 533/534</title></circle>
+<circle cx="129.3" cy="11.0" r="3" style="fill: var(--frontend)"><title>2026-10-19 frontend 531/534</title></circle>
+<circle cx="173.9" cy="11.0" r="3" style="fill: var(--frontend)"><title>2026-10-22 frontend 531/534</title></circle>
+<circle cx="218.5" cy="10.3" r="3" style="fill: var(--frontend)"><title>2026-10-23 frontend 533/534</title></circle>
+<circle cx="263.2" cy="10.3" r="3" style="fill: var(--frontend)"><title>2026-10-25 frontend 533/534</title></circle>
+<circle cx="307.8" cy="10.3" r="3" style="fill: var(--frontend)"><title>2026-10-27 frontend 533/534</title></circle>
+<circle cx="352.4" cy="10.7" r="3" style="fill: var(--frontend)"><title>2026-10-28 frontend 532/534</title></circle>
+<circle cx="397.1" cy="10.3" r="3" style="fill: var(--frontend)"><title>2026-10-31 frontend 533/534</title></circle>
+<circle cx="441.7" cy="10.3" r="3" style="fill: var(--frontend)"><title>2026-11-01 frontend 533/534</title></circle>
+<circle cx="486.3" cy="10.7" r="3" style="fill: var(--frontend)"><title>2026-11-04 frontend 532/534</title></circle>
+<circle cx="530.9" cy="11.0" r="3" style="fill: var(--frontend)"><title>2026-11-07 frontend 531/534</title></circle>
+<circle cx="575.6" cy="10.3" r="3" style="fill: var(--frontend)"><title>2026-11-13 frontend 533/534</title></circle>
+<circle cx="620.2" cy="10.7" r="3" style="fill: var(--frontend)"><title>2026-11-16 frontend 532/534</title></circle>
+<circle cx="664.8" cy="10.7" r="3" style="fill: var(--frontend)"><title>2026-11-18 frontend 532/534</title></circle>
+<circle cx="709.5" cy="10.7" r="3" style="fill: var(--frontend)"><title>2026-11-19 frontend 532/534</title></circle>
+<circle cx="754.1" cy="10.3" r="3" style="fill: var(--frontend)"><title>2026-11-25 frontend 533/534</title></circle>
+<circle cx="798.7" cy="10.3" r="3" style="fill: var(--frontend)"><title>2026-11-28 frontend 533/534</title></circle>
+<circle cx="843.4" cy="10.3" r="3" style="fill: var(--frontend)"><title>2026-12-01 frontend 533/534</title></circle>
+<circle cx="888.0" cy="10.3" r="3" style="fill: var(--frontend)"><title>2026-12-04 frontend 533/534</title></circle>
+<polyline points="40.0,43.8 84.6,43.4 129.3,12.4 173.9,12.4 218.5,11.4 263.2,10.7 307.8,10.7 352.4,11.0 397.1,10.7 441.7,10.7 486.3,11.0 530.9,11.4 575.6,10.7 620.2,11.0 664.8,11.7 709.5,11.7 754.1,11.4 798.7,11.4 843.4,11.4 888.0,11.4" style="fill: none; stroke: var(--backend); stroke-width: 2"/>
 <circle cx="40.0" cy="43.8" r="3" style="fill: var(--backend)"><title>2026-10-12 backend 436/534</title></circle>
-<circle cx="87.1" cy="43.4" r="3" style="fill: var(--backend)"><title>2026-10-13 backend 437/534</title></circle>
-<circle cx="134.2" cy="12.4" r="3" style="fill: var(--backend)"><title>2026-10-19 backend 527/534</title></circle>
-<circle cx="181.3" cy="12.4" r="3" style="fill: var(--backend)"><title>2026-10-22 backend 527/534</title></circle>
-<circle cx="228.4" cy="11.4" r="3" style="fill: var(--backend)"><title>2026-10-23 backend 530/534</title></circle>
-<circle cx="275.6" cy="10.7" r="3" style="fill: var(--backend)"><title>2026-10-25 backend 532/534</title></circle>
-<circle cx="322.7" cy="10.7" r="3" style="fill: var(--backend)"><title>2026-10-27 backend 532/534</title></circle>
-<circle cx="369.8" cy="11.0" r="3" style="fill: var(--backend)"><title>2026-10-28 backend 531/534</title></circle>
-<circle cx="416.9" cy="10.7" r="3" style="fill: var(--backend)"><title>2026-10-31 backend 532/534</title></circle>
-<circle cx="464.0" cy="10.7" r="3" style="fill: var(--backend)"><title>2026-11-01 backend 532/534</title></circle>
-<circle cx="511.1" cy="11.0" r="3" style="fill: var(--backend)"><title>2026-11-04 backend 531/534</title></circle>
-<circle cx="558.2" cy="11.4" r="3" style="fill: var(--backend)"><title>2026-11-07 backend 530/534</title></circle>
-<circle cx="605.3" cy="10.7" r="3" style="fill: var(--backend)"><title>2026-11-13 backend 532/534</title></circle>
-<circle cx="652.4" cy="11.0" r="3" style="fill: var(--backend)"><title>2026-11-16 backend 531/534</title></circle>
-<circle cx="699.6" cy="11.7" r="3" style="fill: var(--backend)"><title>2026-11-18 backend 529/534</title></circle>
-<circle cx="746.7" cy="11.7" r="3" style="fill: var(--backend)"><title>2026-11-19 backend 529/534</title></circle>
-<circle cx="793.8" cy="11.4" r="3" style="fill: var(--backend)"><title>2026-11-25 backend 530/534</title></circle>
-<circle cx="840.9" cy="11.4" r="3" style="fill: var(--backend)"><title>2026-11-28 backend 530/534</title></circle>
-<circle cx="888.0" cy="11.4" r="3" style="fill: var(--backend)"><title>2026-12-01 backend 530/534</title></circle>
-<polyline points="40.0,66.2 87.1,65.5 134.2,31.0 181.3,31.0 228.4,16.5 275.6,16.2 322.7,15.9 369.8,16.2 416.9,16.5 464.0,16.2 511.1,16.2 558.2,29.0 605.3,15.5 652.4,15.5 699.6,15.2 746.7,15.2 793.8,13.4 840.9,13.4 888.0,13.4" style="fill: none; stroke: var(--simulate); stroke-width: 2"/>
+<circle cx="84.6" cy="43.4" r="3" style="fill: var(--backend)"><title>2026-10-13 backend 437/534</title></circle>
+<circle cx="129.3" cy="12.4" r="3" style="fill: var(--backend)"><title>2026-10-19 backend 527/534</title></circle>
+<circle cx="173.9" cy="12.4" r="3" style="fill: var(--backend)"><title>2026-10-22 backend 527/534</title></circle>
+<circle cx="218.5" cy="11.4" r="3" style="fill: var(--backend)"><title>2026-10-23 backend 530/534</title></circle>
+<circle cx="263.2" cy="10.7" r="3" style="fill: var(--backend)"><title>2026-10-25 backend 532/534</title></circle>
+<circle cx="307.8" cy="10.7" r="3" style="fill: var(--backend)"><title>2026-10-27 backend 532/534</title></circle>
+<circle cx="352.4" cy="11.0" r="3" style="fill: var(--backend)"><title>2026-10-28 backend 531/534</title></circle>
+<circle cx="397.1" cy="10.7" r="3" style="fill: var(--backend)"><title>2026-10-31 backend 532/534</title></circle>
+<circle cx="441.7" cy="10.7" r="3" style="fill: var(--backend)"><title>2026-11-01 backend 532/534</title></circle>
+<circle cx="486.3" cy="11.0" r="3" style="fill: var(--backend)"><title>2026-11-04 backend 531/534</title></circle>
+<circle cx="530.9" cy="11.4" r="3" style="fill: var(--backend)"><title>2026-11-07 backend 530/534</title></circle>
+<circle cx="575.6" cy="10.7" r="3" style="fill: var(--backend)"><title>2026-11-13 backend 532/534</title></circle>
+<circle cx="620.2" cy="11.0" r="3" style="fill: var(--backend)"><title>2026-11-16 backend 531/534</title></circle>
+<circle cx="664.8" cy="11.7" r="3" style="fill: var(--backend)"><title>2026-11-18 backend 529/534</title></circle>
+<circle cx="709.5" cy="11.7" r="3" style="fill: var(--backend)"><title>2026-11-19 backend 529/534</title></circle>
+<circle cx="754.1" cy="11.4" r="3" style="fill: var(--backend)"><title>2026-11-25 backend 530/534</title></circle>
+<circle cx="798.7" cy="11.4" r="3" style="fill: var(--backend)"><title>2026-11-28 backend 530/534</title></circle>
+<circle cx="843.4" cy="11.4" r="3" style="fill: var(--backend)"><title>2026-12-01 backend 530/534</title></circle>
+<circle cx="888.0" cy="11.4" r="3" style="fill: var(--backend)"><title>2026-12-04 backend 530/534</title></circle>
+<polyline points="40.0,66.2 84.6,65.5 129.3,31.0 173.9,31.0 218.5,16.5 263.2,16.2 307.8,15.9 352.4,16.2 397.1,16.5 441.7,16.2 486.3,16.2 530.9,29.0 575.6,15.5 620.2,15.5 664.8,15.2 709.5,15.2 754.1,13.4 798.7,13.4 843.4,13.4 888.0,13.4" style="fill: none; stroke: var(--simulate); stroke-width: 2"/>
 <circle cx="40.0" cy="66.2" r="3" style="fill: var(--simulate)"><title>2026-10-12 simulate 371/534</title></circle>
-<circle cx="87.1" cy="65.5" r="3" style="fill: var(--simulate)"><title>2026-10-13 simulate 373/534</title></circle>
-<circle cx="134.2" cy="31.0" r="3" style="fill: var(--simulate)"><title>2026-10-19 simulate 473/534</title></circle>
-<circle cx="181.3" cy="31.0" r="3" style="fill: var(--simulate)"><title>2026-10-22 simulate 473/534</title></circle>
-<circle cx="228.4" cy="16.5" r="3" style="fill: var(--simulate)"><title>2026-10-23 simulate 515/534</title></circle>
-<circle cx="275.6" cy="16.2" r="3" style="fill: var(--simulate)"><title>2026-10-25 simulate 516/534</title></circle>
-<circle cx="322.7" cy="15.9" r="3" style="fill: var(--simulate)"><title>2026-10-27 simulate 517/534</title></circle>
-<circle cx="369.8" cy="16.2" r="3" style="fill: var(--simulate)"><title>2026-10-28 simulate 516/534</title></circle>
-<circle cx="416.9" cy="16.5" r="3" style="fill: var(--simulate)"><title>2026-10-31 simulate 515/534</title></circle>
-<circle cx="464.0" cy="16.2" r="3" style="fill: var(--simulate)"><title>2026-11-01 simulate 516/534</title></circle>
-<circle cx="511.1" cy="16.2" r="3" style="fill: var(--simulate)"><title>2026-11-04 simulate 516/534</title></circle>
-<circle cx="558.2" cy="29.0" r="3" style="fill: var(--simulate)"><title>2026-11-07 simulate 479/534</title></circle>
-<circle cx="605.3" cy="15.5" r="3" style="fill: var(--simulate)"><title>2026-11-13 simulate 518/534</title></circle>
-<circle cx="652.4" cy="15.5" r="3" style="fill: var(--simulate)"><title>2026-11-16 simulate 518/534</title></circle>
-<circle cx="699.6" cy="15.2" r="3" style="fill: var(--simulate)"><title>2026-11-18 simulate 519/534</title></circle>
-<circle cx="746.7" cy="15.2" r="3" style="fill: var(--simulate)"><title>2026-11-19 simulate 519/534</title></circle>
-<circle cx="793.8" cy="13.4" r="3" style="fill: var(--simulate)"><title>2026-11-25 simulate 524/534</title></circle>
-<circle cx="840.9" cy="13.4" r="3" style="fill: var(--simulate)"><title>2026-11-28 simulate 524/534</title></circle>
-<circle cx="888.0" cy="13.4" r="3" style="fill: var(--simulate)"><title>2026-12-01 simulate 524/534</title></circle>
-<polyline points="40.0,76.5 87.1,75.8 134.2,43.4 181.3,43.4 228.4,22.1 275.6,21.7 322.7,26.5 369.8,24.8 416.9,25.2 464.0,24.8 511.1,24.8 558.2,37.6 605.3,23.4 652.4,23.4 699.6,18.6 746.7,18.6 793.8,17.6 840.9,17.9 888.0,17.9" style="fill: none; stroke: var(--validate); stroke-width: 2"/>
+<circle cx="84.6" cy="65.5" r="3" style="fill: var(--simulate)"><title>2026-10-13 simulate 373/534</title></circle>
+<circle cx="129.3" cy="31.0" r="3" style="fill: var(--simulate)"><title>2026-10-19 simulate 473/534</title></circle>
+<circle cx="173.9" cy="31.0" r="3" style="fill: var(--simulate)"><title>2026-10-22 simulate 473/534</title></circle>
+<circle cx="218.5" cy="16.5" r="3" style="fill: var(--simulate)"><title>2026-10-23 simulate 515/534</title></circle>
+<circle cx="263.2" cy="16.2" r="3" style="fill: var(--simulate)"><title>2026-10-25 simulate 516/534</title></circle>
+<circle cx="307.8" cy="15.9" r="3" style="fill: var(--simulate)"><title>2026-10-27 simulate 517/534</title></circle>
+<circle cx="352.4" cy="16.2" r="3" style="fill: var(--simulate)"><title>2026-10-28 simulate 516/534</title></circle>
+<circle cx="397.1" cy="16.5" r="3" style="fill: var(--simulate)"><title>2026-10-31 simulate 515/534</title></circle>
+<circle cx="441.7" cy="16.2" r="3" style="fill: var(--simulate)"><title>2026-11-01 simulate 516/534</title></circle>
+<circle cx="486.3" cy="16.2" r="3" style="fill: var(--simulate)"><title>2026-11-04 simulate 516/534</title></circle>
+<circle cx="530.9" cy="29.0" r="3" style="fill: var(--simulate)"><title>2026-11-07 simulate 479/534</title></circle>
+<circle cx="575.6" cy="15.5" r="3" style="fill: var(--simulate)"><title>2026-11-13 simulate 518/534</title></circle>
+<circle cx="620.2" cy="15.5" r="3" style="fill: var(--simulate)"><title>2026-11-16 simulate 518/534</title></circle>
+<circle cx="664.8" cy="15.2" r="3" style="fill: var(--simulate)"><title>2026-11-18 simulate 519/534</title></circle>
+<circle cx="709.5" cy="15.2" r="3" style="fill: var(--simulate)"><title>2026-11-19 simulate 519/534</title></circle>
+<circle cx="754.1" cy="13.4" r="3" style="fill: var(--simulate)"><title>2026-11-25 simulate 524/534</title></circle>
+<circle cx="798.7" cy="13.4" r="3" style="fill: var(--simulate)"><title>2026-11-28 simulate 524/534</title></circle>
+<circle cx="843.4" cy="13.4" r="3" style="fill: var(--simulate)"><title>2026-12-01 simulate 524/534</title></circle>
+<circle cx="888.0" cy="13.4" r="3" style="fill: var(--simulate)"><title>2026-12-04 simulate 524/534</title></circle>
+<polyline points="40.0,76.5 84.6,75.8 129.3,43.4 173.9,43.4 218.5,22.1 263.2,21.7 307.8,26.5 352.4,24.8 397.1,25.2 441.7,24.8 486.3,24.8 530.9,37.6 575.6,23.4 620.2,23.4 664.8,18.6 709.5,18.6 754.1,17.6 798.7,17.9 843.4,17.9 888.0,17.2" style="fill: none; stroke: var(--validate); stroke-width: 2"/>
 <circle cx="40.0" cy="76.5" r="3" style="fill: var(--validate)"><title>2026-10-12 validate 341/534</title></circle>
-<circle cx="87.1" cy="75.8" r="3" style="fill: var(--validate)"><title>2026-10-13 validate 343/534</title></circle>
-<circle cx="134.2" cy="43.4" r="3" style="fill: var(--validate)"><title>2026-10-19 validate 437/534</title></circle>
-<circle cx="181.3" cy="43.4" r="3" style="fill: var(--validate)"><title>2026-10-22 validate 437/534</title></circle>
-<circle cx="228.4" cy="22.1" r="3" style="fill: var(--validate)"><title>2026-10-23 validate 499/534</title></circle>
-<circle cx="275.6" cy="21.7" r="3" style="fill: var(--validate)"><title>2026-10-25 validate 500/534</title></circle>
-<circle cx="322.7" cy="26.5" r="3" style="fill: var(--validate)"><title>2026-10-27 validate 486/534</title></circle>
-<circle cx="369.8" cy="24.8" r="3" style="fill: var(--validate)"><title>2026-10-28 validate 491/534</title></circle>
-<circle cx="416.9" cy="25.2" r="3" style="fill: var(--validate)"><title>2026-10-31 validate 490/534</title></circle>
-<circle cx="464.0" cy="24.8" r="3" style="fill: var(--validate)"><title>2026-11-01 validate 491/534</title></circle>
-<circle cx="511.1" cy="24.8" r="3" style="fill: var(--validate)"><title>2026-11-04 validate 491/534</title></circle>
-<circle cx="558.2" cy="37.6" r="3" style="fill: var(--validate)"><title>2026-11-07 validate 454/534</title></circle>
-<circle cx="605.3" cy="23.4" r="3" style="fill: var(--validate)"><title>2026-11-13 validate 495/534</title></circle>
-<circle cx="652.4" cy="23.4" r="3" style="fill: var(--validate)"><title>2026-11-16 validate 495/534</title></circle>
-<circle cx="699.6" cy="18.6" r="3" style="fill: var(--validate)"><title>2026-11-18 validate 509/534</title></circle>
-<circle cx="746.7" cy="18.6" r="3" style="fill: var(--validate)"><title>2026-11-19 validate 509/534</title></circle>
-<circle cx="793.8" cy="17.6" r="3" style="fill: var(--validate)"><title>2026-11-25 validate 512/534</title></circle>
-<circle cx="840.9" cy="17.9" r="3" style="fill: var(--validate)"><title>2026-11-28 validate 511/534</title></circle>
-<circle cx="888.0" cy="17.9" r="3" style="fill: var(--validate)"><title>2026-12-01 validate 511/534</title></circle>
+<circle cx="84.6" cy="75.8" r="3" style="fill: var(--validate)"><title>2026-10-13 validate 343/534</title></circle>
+<circle cx="129.3" cy="43.4" r="3" style="fill: var(--validate)"><title>2026-10-19 validate 437/534</title></circle>
+<circle cx="173.9" cy="43.4" r="3" style="fill: var(--validate)"><title>2026-10-22 validate 437/534</title></circle>
+<circle cx="218.5" cy="22.1" r="3" style="fill: var(--validate)"><title>2026-10-23 validate 499/534</title></circle>
+<circle cx="263.2" cy="21.7" r="3" style="fill: var(--validate)"><title>2026-10-25 validate 500/534</title></circle>
+<circle cx="307.8" cy="26.5" r="3" style="fill: var(--validate)"><title>2026-10-27 validate 486/534</title></circle>
+<circle cx="352.4" cy="24.8" r="3" style="fill: var(--validate)"><title>2026-10-28 validate 491/534</title></circle>
+<circle cx="397.1" cy="25.2" r="3" style="fill: var(--validate)"><title>2026-10-31 validate 490/534</title></circle>
+<circle cx="441.7" cy="24.8" r="3" style="fill: var(--validate)"><title>2026-11-01 validate 491/534</title></circle>
+<circle cx="486.3" cy="24.8" r="3" style="fill: var(--validate)"><title>2026-11-04 validate 491/534</title></circle>
+<circle cx="530.9" cy="37.6" r="3" style="fill: var(--validate)"><title>2026-11-07 validate 454/534</title></circle>
+<circle cx="575.6" cy="23.4" r="3" style="fill: var(--validate)"><title>2026-11-13 validate 495/534</title></circle>
+<circle cx="620.2" cy="23.4" r="3" style="fill: var(--validate)"><title>2026-11-16 validate 495/534</title></circle>
+<circle cx="664.8" cy="18.6" r="3" style="fill: var(--validate)"><title>2026-11-18 validate 509/534</title></circle>
+<circle cx="709.5" cy="18.6" r="3" style="fill: var(--validate)"><title>2026-11-19 validate 509/534</title></circle>
+<circle cx="754.1" cy="17.6" r="3" style="fill: var(--validate)"><title>2026-11-25 validate 512/534</title></circle>
+<circle cx="798.7" cy="17.9" r="3" style="fill: var(--validate)"><title>2026-11-28 validate 511/534</title></circle>
+<circle cx="843.4" cy="17.9" r="3" style="fill: var(--validate)"><title>2026-12-01 validate 511/534</title></circle>
+<circle cx="888.0" cy="17.2" r="3" style="fill: var(--validate)"><title>2026-12-04 validate 513/534</title></circle>
 </svg>
 <div class="legend muted"><span><i style="background: var(--frontend)"></i>frontend</span><span><i style="background: var(--backend)"></i>backend</span><span><i style="background: var(--simulate)"></i>simulate</span><span><i style="background: var(--validate)"></i>validate</span></div>
 
 <div class="table-wrap"><table><tr><th>Date</th><th>Models</th><th>frontend</th><th>backend</th><th>simulate</th><th>validate</th><th></th></tr>
+<tr><td><a href="runs/2026-12-04/">2026-12-04</a></td><td>534</td><td>533 <span class="muted">(99.8 %)</span></td><td>530 <span class="muted">(99.3 %)</span></td><td>524 <span class="muted">(98.1 %)</span></td><td>513 <span class="muted">(96.1 %)</span></td><td><a href="runs/2026-12-04/report.html">per model</a></td></tr>
 <tr><td><a href="runs/2026-12-01/">2026-12-01</a></td><td>534</td><td>533 <span class="muted">(99.8 %)</span></td><td>530 <span class="muted">(99.3 %)</span></td><td>524 <span class="muted">(98.1 %)</span></td><td>511 <span class="muted">(95.7 %)</span></td><td><a href="runs/2026-12-01/report.html">per model</a></td></tr>
 <tr><td><a href="runs/2026-11-28/">2026-11-28</a></td><td>534</td><td>533 <span class="muted">(99.8 %)</span></td><td>530 <span class="muted">(99.3 %)</span></td><td>524 <span class="muted">(98.1 %)</span></td><td>511 <span class="muted">(95.7 %)</span></td><td><a href="runs/2026-11-28/report.html">per model</a></td></tr>
 <tr><td><a href="runs/2026-11-25/">2026-11-25</a></td><td>534</td><td>533 <span class="muted">(99.8 %)</span></td><td>530 <span class="muted">(99.3 %)</span></td><td>524 <span class="muted">(98.1 %)</span></td><td>512 <span class="muted">(95.9 %)</span></td><td><a href="runs/2026-11-25/report.html">per model</a></td></tr>
