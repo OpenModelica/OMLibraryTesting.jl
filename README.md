@@ -28,7 +28,7 @@ The report's signal viewer plots the band at 101 evenly spaced times.
 ## Latest coverage
 
 <!-- coverage:begin (scripts/publish_coverage.jl) -->
-Measured 2026-12-06 on 425 MSL 3.2.3 example models: frontend 424 (99.8 %), backend 422 (99.3 %), simulate 410 (96.5 %), validate 390 (91.8 %). Per domain and what stops the rest: [docs/COVERAGE.md](docs/COVERAGE.md).
+Measured 2026-12-13 on 425 MSL 3.2.3 example models: frontend 424 (99.8 %), backend 422 (99.3 %), simulate 414 (97.4 %), validate 394 (92.7 %). Per domain and what stops the rest: [docs/COVERAGE.md](docs/COVERAGE.md).
 <!-- coverage:end -->
 
 <!-- coverage-4.1.0:begin (scripts/publish_coverage.jl) -->
