@@ -3,6 +3,15 @@ library = "MSL 3.2.3"
 
 [[runs]]
 backend = 422
+commits = ["OM.jl 3cf600f", "ImmutableList.jl e4e35af", "MetaModelica.jl 92e8f91", "OMBackend.jl a19dac2", "OMFrontend.jl 855ca4b", "OMLibraryTesting.jl 89d22d5", "OMRuntimeExternalC.jl 65c6b0a", "OpenModelicaParser.jl 71cf3ae"]
+date = "2026-12-20"
+frontend = 423
+models = 425
+note = "No-skip run on GitHub Actions (ubuntu-latest, Julia 1.13), 2 shards of 1 workers, 600 s per model"
+simulate = 416
+validate = 393
+[[runs]]
+backend = 422
 commits = ["OM.jl c4e0b10", "ImmutableList.jl e4e35af", "MetaModelica.jl 92e8f91", "OMBackend.jl 72312c9", "OMFrontend.jl 46e9e8d", "OMLibraryTesting.jl d48bc88", "OMRuntimeExternalC.jl 65c6b0a", "OpenModelicaParser.jl 71cf3ae"]
 date = "2026-12-13"
 frontend = 424
