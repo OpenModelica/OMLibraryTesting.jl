@@ -2,6 +2,15 @@ badge = "validate"
 library = "MSL 4.1.0"
 
 [[runs]]
+backend = 531
+commits = ["OM.jl 8e1866b", "ImmutableList.jl e4e35af", "MetaModelica.jl 92e8f91", "OMBackend.jl d5f3f7d", "OMFrontend.jl 855ca4b", "OMLibraryTesting.jl 89d1743", "OMRuntimeExternalC.jl 65c6b0a", "OpenModelicaParser.jl 71cf3ae"]
+date = "2026-12-22"
+frontend = 534
+models = 534
+note = "No-skip run on GitHub Actions (ubuntu-latest, Julia 1.13), 2 shards of 1 workers, 600 s per model"
+simulate = 528
+validate = 517
+[[runs]]
 backend = 530
 commits = ["OM.jl 3cf600f", "ImmutableList.jl e4e35af", "MetaModelica.jl 92e8f91", "OMBackend.jl a19dac2", "OMFrontend.jl 855ca4b", "OMLibraryTesting.jl 7c79d80", "OMRuntimeExternalC.jl 65c6b0a", "OpenModelicaParser.jl 71cf3ae"]
 date = "2026-12-19"
