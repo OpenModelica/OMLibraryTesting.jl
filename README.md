@@ -32,7 +32,7 @@ Measured 2026-12-27 on 425 MSL 3.2.3 example models: frontend 424 (99.8 %), back
 <!-- coverage:end -->
 
 <!-- coverage-4.1.0:begin (scripts/publish_coverage.jl) -->
-Measured 2026-12-31 on 534 MSL 4.1.0 example models: frontend 534 (100.0 %), backend 534 (100.0 %), simulate 534 (100.0 %), validate 516 (96.6 %). Per domain and what stops the rest: [docs/COVERAGE_4.1.0.md](docs/COVERAGE_4.1.0.md).
+Measured 2027-01-01 on 534 MSL 4.1.0 example models: frontend 534 (100.0 %), backend 534 (100.0 %), simulate 534 (100.0 %), validate 516 (96.6 %). Per domain and what stops the rest: [docs/COVERAGE_4.1.0.md](docs/COVERAGE_4.1.0.md).
 <!-- coverage-4.1.0:end -->
 
 Every published run, by date, with the trend: the [coverage site](https://openmodelica.github.io/OMLibraryTesting.jl/) (MSL 3.2.3; MSL 4.1.0 in [msl-4.1.0/](https://openmodelica.github.io/OMLibraryTesting.jl/msl-4.1.0/)).
